@@ -1,0 +1,15 @@
+# Python 虚拟环境（本地安装依赖时创建，不要提交）
+llm_learn/
+.venv/
+venv/
+
+# 本地 API Key（config/load_key.py 会生成 Key.json）
+Key.json
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# NLTK 离线资源
+nltk_data/
